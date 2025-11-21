@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: rhdh-remote-cluster-test-nov21-2-repository
+spec:
+  url: https://github.com/rhdh-JslYoon-org/rhdh-remote-cluster-test-nov21-2
